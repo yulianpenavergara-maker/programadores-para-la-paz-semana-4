@@ -1,0 +1,4 @@
+Es importante que las comunidades puedan crear sus propias herramientas tecnológicas
+ porque les da independencia y control sobre sus necesidades. 
+ Con tecnologías abiertas como Node.js, cualquier grupo puede desarrollar aplicaciones 
+ sin depender de empresas grandes o pagar licencias costosas.
